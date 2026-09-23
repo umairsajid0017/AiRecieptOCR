@@ -1,0 +1,24 @@
+{
+  "name": "airecieptocr",
+  "version": "1.0.0",
+  "description": "> Extract structured data from **receipt or invoice** images using a **vision model** (Ollama API) — with a shared pipeline for both API and UI.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umairsajid0017/AiRecieptOCR.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/umairsajid0017/AiRecieptOCR/issues"
+  },
+  "homepage": "https://github.com/umairsajid0017/AiRecieptOCR#readme",
+  "dependencies": {
+    "serverless-python-requirements": "^6.1.2"
+  }
+}

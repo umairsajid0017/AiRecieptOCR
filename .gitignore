@@ -1,5 +1,13 @@
 .gradio/
 .env
 __pycache__/
+*.py[cod]
 myenv/
 venv/
+.venv/
+node_modules/
+.serverless/
+vendor/
+temp_wheels/
+*.whl
+response*.json
