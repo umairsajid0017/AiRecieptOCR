@@ -6,7 +6,7 @@ provider:
   name: aws
   runtime: python3.11
   stage: ${opt:stage, 'dev'}
-  region: ${opt:region, 'ap-southeast-1'}
+  region: ${opt:region, 'eu-west-2'}
   memorySize: 1024
   timeout: 29
   environment:

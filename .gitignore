@@ -1,5 +1,4 @@
 .gradio/
-.env
 __pycache__/
 *.py[cod]
 myenv/
@@ -11,3 +10,4 @@ vendor/
 temp_wheels/
 *.whl
 response*.json
+config.bat
