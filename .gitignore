@@ -10,4 +10,5 @@ vendor/
 temp_wheels/
 *.whl
 response*.json
+!.env.example
 config.bat
